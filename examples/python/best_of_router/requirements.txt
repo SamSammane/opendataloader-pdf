@@ -1,0 +1,6 @@
+markitdown[all]
+opendataloader-pdf
+pdfplumber
+paddleocr[doc-parser]
+# paddlepaddle must be installed separately (CPU wheel or CUDA-matched GPU wheel):
+# https://www.paddlepaddle.org.cn/en/install/quick
