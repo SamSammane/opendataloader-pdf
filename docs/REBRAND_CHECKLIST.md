@@ -1,7 +1,7 @@
 # Rebrand Checklist — opendataloader-pdf
 
-> Companion to `docs/AI_READY_PLATFORM_PLAN.md`. Target name undecided —
-> `{{BRAND}}` below. ~841 "opendataloader" occurrences total (excl.
+> Companion to `docs/AI_READY_PLATFORM_PLAN.md`. Target name:
+> `Qrawlex` below. ~841 "opendataloader" occurrences total (excl.
 > lockfiles); ~317 are the Java namespace.
 >
 > ⚠️ `content/docs/` auto-syncs to opendataloader.org on release
@@ -56,7 +56,7 @@ Python/Node wrappers — defer it (or keep it permanently) to minimize churn.
 
 ## 4. Java namespace (optional, deferred)
 
-- [ ] `org.opendataloader.pdf.*` → `{{brand}}.pdf.*`: ~100+ files, directory
+- [ ] `org.opendataloader.pdf.*` → `qrawlex.pdf.*`: ~100+ files, directory
       moves, `Main-Class` in shade config, reflection/service-loader refs.
       Do only if brand purity of the library API matters.
 
@@ -64,4 +64,4 @@ Python/Node wrappers — defer it (or keep it permanently) to minimize churn.
 
 - No env vars carry the brand (no `OPENDATALOADER_*` anywhere).
 - No Docker images exist yet — the platform's new `pdf-service` image (see
-  plan §4.1) should be born under `{{BRAND}}` naming from day one.
+  plan §4.1) should be born under `Qrawlex` naming from day one.
